@@ -1,0 +1,13 @@
+# Reports
+reports/
+*.pcap
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
